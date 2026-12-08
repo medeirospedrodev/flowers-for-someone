@@ -1,36 +1,33 @@
-<html lang="en">
-
+<!doctype html>
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="shortcut icon" href="images/gift.png" type="image/x-icon">
+  <meta name="theme-color" content="#090611">
+  <title>Uma surpresa para Julia 💗</title>
   <link rel="stylesheet" href="css/index.css">
-
-  <!-- Document Title -->
-  <title>FLOWERS FOR SOMEONE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body{margin:0;min-height:100vh;background:#090611;color:#fff;font-family:Montserrat,sans-serif;overflow:hidden}
+    .night{opacity:.8}.intro{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px}
+    .eyebrow{color:#f5b8d0;letter-spacing:.22em;text-transform:uppercase;font-size:.72rem}
+    h1{font-family:'Dancing Script',cursive;font-size:clamp(3.4rem,10vw,6.5rem);font-weight:600;margin:12px 0;color:#ffe5ef;text-shadow:0 0 28px #e86a9c66}
+    .intro p{max-width:520px;line-height:1.8;color:#e9dce5;font-size:clamp(.95rem,2.5vw,1.1rem)}
+    .btn{margin-top:28px;padding:16px 28px;border:1px solid #f2a9c8;border-radius:999px;background:#a83c6c;color:white;font:600 1rem Montserrat,sans-serif;box-shadow:0 0 30px #d84d8860;transition:.25s}
+    .btn:hover{transform:translateY(-3px);background:#c04e80}.signature{margin-top:26px;color:#d9b7c8;font-family:'Dancing Script',cursive;font-size:1.6rem}
+    .hearts{position:absolute;inset:0;pointer-events:none;overflow:hidden}.hearts span{position:absolute;bottom:-40px;color:#f5a9c7;opacity:.45;animation:rise 12s linear infinite}.hearts span:nth-child(1){left:12%;animation-delay:0s}.hearts span:nth-child(2){left:34%;animation-delay:3s}.hearts span:nth-child(3){left:68%;animation-delay:6s}.hearts span:nth-child(4){left:87%;animation-delay:2s}@keyframes rise{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+  </style>
 </head>
-
 <body>
-  <!-- Background -->
-  <div class="night"></div>
-
-  <!-- Title -->
-  <h1 class="title"></h1>
-
-  <!-- Button -->
-  <div style="position: absolute; top: 60vh; width: 100%; display: flex; justify-content: center;">
-    <a href="flower.html" class="btn">
-      <svg height="24" width="24" fill="#FFFFFF" viewBox="0 0 24 24" data-name="Layer 1" id="Layer_1" class="sparkle">
-        <path
-          d="M10,21.236,6.755,14.745.264,11.5,6.755,8.255,10,1.764l3.245,6.491L19.736,11.5l-6.491,3.245ZM18,21l1.5,3L21,21l3-1.5L21,18l-1.5-3L18,18l-3,1.5ZM19.333,4.667,20.5,7l1.167-2.333L24,3.5,21.667,2.333,20.5,0,19.333,2.333,17,3.5Z">
-        </path>
-      </svg>
-
-      <span class="text">Open</span>
-    </a>
-  </div>
-
-  <script src="js/index.js"></script>
+  <div class="night"></div><div class="hearts" aria-hidden="true"><span>♥</span><span>✦</span><span>♥</span><span>♡</span></div>
+  <main class="intro">
+    <div class="eyebrow">um presente feito com amor</div>
+    <h1>Julia</h1>
+    <p>Preparei uma pequena surpresa para você. Espero que ela consiga mostrar um pouquinho do carinho que tenho no coração.</p>
+    <a class="btn" href="flower.html">Abrir minha surpresa ♥</a>
+    <div class="signature">Com carinho, Pedro</div>
+  </main>
 </body>
-
 </html>
